@@ -27,3 +27,6 @@ Orbilux, işletmenizde zaten kurulu olan IP kameralara bağlanan bir görüntü 
 - Demo ve bilgi: [orbilux.netlify.app](https://orbilux.netlify.app)
 - Instagram: [@orbiluux](https://www.instagram.com/orbiluux/)
 - Threads: [@orbiluux](https://www.threads.com/@orbiluux)
+- TikTok: [@orbiluux](https://www.tiktok.com/@orbiluux)
+- YouTube: [@orbiluxai](https://www.youtube.com/@orbiluxai)
+- E-posta: [orbiluux@gmail.com](mailto:orbiluux@gmail.com)
